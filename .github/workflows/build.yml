@@ -17,7 +17,7 @@ jobs:
           pip install ursina pyinstaller
       - name: Build EXE
         run: |
-          pyinstaller --onedir --noconsole --collect-all ursina --collect-all panda3d "last_train_3d (1).py"
+          pyinstaller --onedir --collect-all ursina --collect-all panda3d "last_train_3d (1).py"
       - name: Upload Build
         uses: actions/upload-artifact@v4
         with:
